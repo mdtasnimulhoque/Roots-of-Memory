@@ -253,6 +253,16 @@ Built with modern web technologies to combine botanical research, bilingual cont
 
 ### Pritam Das
 
+---
+
+## Acknowledgements
+
+**Digital Guidance & Development Support — [Md Tasnimul Hoque](https://github.com/mdtasnimulhoque)**
+
+I contributed to this project by providing guidance and support with its digital development, application creation, research preparation, and presentation. I also helped translate the students' research into an interactive bilingual web exhibition, bringing traditional botanical knowledge into a more accessible digital format.
+
+This project remains the work of the student researchers, under the guidance of their teacher. I'm grateful to have contributed to bringing their work to life digitally.
+
 </div>
 
 ---
