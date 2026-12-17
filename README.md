@@ -59,10 +59,10 @@ The project explores household-level changes in medicinal plant cultivation and 
 
 | Research area | Households |
 |:---:|:---:|
-| Sultanpur | 50 |
-| Routh Para | 50 |
-| Buraburi Tala | 50 |
-| **Total** | **150** |
+| Sultanpur | 50+ |
+| Routh Para | 50+ |
+| Buraburi Tala | 50+ |
+| **Total** | **150+** |
 
 </div>
 
