@@ -1,0 +1,8 @@
+{
+  "name": "The Vanishing Green Heritage",
+  "description": "India's Living Plant Knowledge — A bilingual botanical research exhibition documenting 30 traditional household plants, ethnobotany, and scientific evidence, by Maheshmati D.N. Saha Vidyabhaban, Malda, West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

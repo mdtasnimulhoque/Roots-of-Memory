@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Serif Bengali", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAFBF9;
+    color: #111814;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.lang-bn {
+  font-family: "Noto Serif Bengali", "Plus Jakarta Sans", system-ui, sans-serif;
+  line-height: 1.78;
+}
+
+.lang-bn h1,
+.lang-bn h2,
+.lang-bn h3,
+.lang-bn .font-editorial {
+  font-family: "Noto Serif Bengali", "Cormorant Garamond", serif;
+}
+
+@keyframes botanicalFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-intro-text-1 {
+  opacity: 0;
+  animation: botanicalFadeUp 0.6s ease-out 0.3s forwards;
+}
+
+.animate-intro-text-2 {
+  opacity: 0;
+  animation: botanicalFadeUp 0.7s ease-out 0.55s forwards;
+}
+
+.animate-intro-text-3 {
+  opacity: 0;
+  animation: botanicalFadeUp 0.7s ease-out 0.8s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
